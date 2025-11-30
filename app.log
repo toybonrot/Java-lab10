@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-11-30T14:11:43.465006600Z</date>
+  <millis>1764511903465</millis>
+  <nanos>6600</nanos>
+  <sequence>0</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>&lt;init&gt;</method>
+  <thread>3</thread>
+  <message>Logger initialized successfully.</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-11-30T14:11:45.596149600Z</date>
+  <millis>1764511905596</millis>
+  <nanos>149600</nanos>
+  <sequence>0</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>&lt;init&gt;</method>
+  <thread>3</thread>
+  <message>Logger initialized successfully.</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-11-30T14:12:22.242072400Z</date>
+  <millis>1764511942242</millis>
+  <nanos>72400</nanos>
+  <sequence>0</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>&lt;init&gt;</method>
+  <thread>3</thread>
+  <message>Logger initialized successfully.</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-11-30T14:16:02.893454900Z</date>
+  <millis>1764512162893</millis>
+  <nanos>454900</nanos>
+  <sequence>0</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>&lt;init&gt;</method>
+  <thread>3</thread>
+  <message>Logger initialized successfully.</message>
+</record>
+<record>
+  <date>2025-11-30T14:16:08.028158300Z</date>
+  <millis>1764512168028</millis>
+  <nanos>158300</nanos>
+  <sequence>1</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>start</method>
+  <thread>3</thread>
+  <message>Application started.</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-11-30T14:16:54.798062700Z</date>
+  <millis>1764512214798</millis>
+  <nanos>62700</nanos>
+  <sequence>0</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>&lt;init&gt;</method>
+  <thread>3</thread>
+  <message>Logger initialized successfully.</message>
+</record>
+<record>
+  <date>2025-11-30T14:16:56.626673800Z</date>
+  <millis>1764512216626</millis>
+  <nanos>673800</nanos>
+  <sequence>1</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>start</method>
+  <thread>3</thread>
+  <message>Application started.</message>
+</record>
+<record>
+  <date>2025-11-30T14:17:22.559404400Z</date>
+  <millis>1764512242559</millis>
+  <nanos>404400</nanos>
+  <sequence>2</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>start</method>
+  <thread>3</thread>
+  <message>File read successfully: C:\Users\JA JA\Desktop\Books.txt</message>
+</record>
+<record>
+  <date>2025-11-30T14:18:52.344706Z</date>
+  <millis>1764512332344</millis>
+  <nanos>706000</nanos>
+  <sequence>3</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>start</method>
+  <thread>3</thread>
+  <message>Displayed all books.</message>
+</record><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-11-30T14:20:30.076655100Z</date>
+  <millis>1764512430076</millis>
+  <nanos>655100</nanos>
+  <sequence>0</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>&lt;init&gt;</method>
+  <thread>3</thread>
+  <message>Logger initialized successfully.</message>
+</record>
+<record>
+  <date>2025-11-30T14:20:34.145183100Z</date>
+  <millis>1764512434145</millis>
+  <nanos>183100</nanos>
+  <sequence>1</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>start</method>
+  <thread>3</thread>
+  <message>Application started.</message>
+</record>
+<record>
+  <date>2025-11-30T14:20:44.433014200Z</date>
+  <millis>1764512444433</millis>
+  <nanos>14200</nanos>
+  <sequence>2</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>start</method>
+  <thread>3</thread>
+  <message>File read successfully: C:\Users\JA JA\Desktop\Books.txt</message>
+</record>
+<record>
+  <date>2025-11-30T14:20:47.619128Z</date>
+  <millis>1764512447619</millis>
+  <nanos>128000</nanos>
+  <sequence>3</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>start</method>
+  <thread>3</thread>
+  <message>Displayed all books.</message>
+</record>
+<record>
+  <date>2025-11-30T14:20:55.227530Z</date>
+  <millis>1764512455227</millis>
+  <nanos>530000</nanos>
+  <sequence>4</sequence>
+  <logger>controllers.BookController</logger>
+  <level>INFO</level>
+  <class>controllers.BookController</class>
+  <method>start</method>
+  <thread>3</thread>
+  <message>Application terminated.</message>
+</record>
+</log>
